@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Cancel Page</title>
+    
+    <style>
+        body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+    color: aliceblue;
+    text-align: left;
+}
+
+.background-container {
+    background: url(back.jpeg) no-repeat center center fixed;
+    background-size: cover;
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    filter: blur(5px);
+    z-index: -1;
+
+}
+
+header {
+    background-color: #000000;
+    color: aliceblue;
+    text-align: right;
+    padding: 20px;
+    width: 100%;
+
+}
+
+header h1 {
+    margin-top: 12px ;
+    margin-right: 5%;
+            
+}
+
+nav {
+    background-color: #000000;
+    text-align: center;
+    padding: 10px;
+    width: 100%;
+    margin-top: -60px;
+}
+
+nav a {
+    color: aliceblue;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+    font-size: 22px;
+    transform: scale(1.1);
+    border: 1px;
+
+}
+
+nav a:hover {
+    border: 2px solid aliceblue;
+    margin: 20px;
+    border-color: aliceblue;
+    transition: 0.3s;
+    transform-origin: 0.3s;
+    background-color: aliceblue;
+    color: black;
+    font-size: 25px;
+    border-radius: 15%;
+    border-width: 10px;
+
+}
+
+.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: red;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+.btn:hover {
+    background-color: #0056b3;
+}
+
+.btn1 {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: cadetblue;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+    position: absolute;
+    top: -300%;
+    left: -95%;
+
+}
+
+.btn1:hover {
+    background-color: #0056b3;
+}
+
+.profile-btn {
+    position: absolute;
+            top: auto;
+            left: auto;
+            background-color: aliceblue;
+            color: aliceblue;
+            text-decoration: none;
+            padding: 5px;
+            border-radius: 50%;
+            font-weight: bold;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: background-color 0.3s;
+        }
+
+.profile-btn:hover {
+    background-color: #ffffff;
+    transform: scale(1.1);
+}
+
+.container {
+    text-align: left;
+    padding: 50px;
+    max-width: 800px;
+    margin: 0 auto;
+    position: absolute;
+    z-index: 1;
+    top: 28%;
+    left: 30%;
+}
+
+.container h2 {
+    font-size: 37px;
+}
+
+.booking-btn {
+    display: inline-block;
+    padding: 20px 40px;
+    background-color: #000000;
+    color: aliceblue;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.3s;
+    margin-top: 20px;
+
+}
+
+.booking-btn:hover {
+    background-color: #ffffff;
+    color: #000000;
+    font-size: 20px;
+}
+
+footer {
+    background-color: #000000;
+    color: aliceblue;
+    text-align: center;
+    padding: 6px 0;
+    width: 100%;
+    position: absolute;
+    bottom: 0;
+    z-index: 0;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.footer-section {
+    flex: 1;
+    padding: 0 20px;
+}
+
+.footer-section h2 {
+    color: aliceblue;
+    margin-bottom: 10px;
+}
+
+.footer-section p {
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.footer a {
+    background-color: aliceblue;
+    color: aliceblue;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+    font-size: 22px;
+    border: 1px;
+
+}
+
+.footer-section a:hover {
+
+    width: 20;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+.cancellation-table {
+    margin-top:10% ;  
+}
+
+.cancellation-table table {
+    margin: 20px auto;
+    border-collapse: collapse;
+    width: 100%;
+    border-radius: 5%;
+    border-color: aliceblue;
+}
+
+.cancellation-table th,
+.cancellation-table td {
+    border: 1px solid white;
+    padding: 12px 15px;
+    border-radius: 5%;
+    border-top: none;
+    border-left: none;
+    border-right: none;
+}
+
+.confirmation-message {
+    text-align: center;
+}
+
+.confirmation-message .buttons {
+    margin-top: 10%;
+}
+
+.buttons button {
+    margin: 0 10px;
+    padding: 10px 20px;
+    cursor: pointer;
+    border: none;
+    border-radius: 5px;
+}
+
+.cancel-button {
+    background-color: #000000;
+    color: white;
+    font-weight: bolder;
+}
+
+.cancel-button:hover {
+    background-color: #ff0000;
+    font-size:15px ;
+    font-weight: bolder;
+    transition: 0.3s;
+}
+
+.home-button {
+    background-color: #000000;
+    color: white;
+}
+
+.home-button:hover {
+    background-color: #00ff37;
+    font-size:15px ;
+    transition: 0.3s;
+}
+
+.history-button {
+    background-color: black;
+    color: aliceblue;
+    position: absolute;
+    left: 10px;
+    margin-top: 2%;
+    cursor: pointer;
+    border-radius: 6px;
+    height: 5%;
+    font-weight: 600;
+}
+
+.history-button:hover {
+    background-color: aliceblue;
+    color: black;
+    transition: 0.3s;
+    font-size: 15px;
+    
+}
+
+.e {
+    position: absolute;
+    top: 20%;
+    left: 50%;
+    transform: translateX(-50%);
+}
+    </style>
+</head>
+
+<body>
+
+
+    <div class="background-container"></div>
+
+    <header>
+        <a href="" class="profile-btn"><img src="user.png" alt="Profile Icon" width="50"></a>
+        <h1>E7GEZ</h1>
+        <nav>
+            <a href="">Home</a>
+            <a href="">Discover</a>
+            <a href="">Community</a>
+            <a href="">About</a>
+        </nav>
+    </header>
+
+
+    <a href="historyadmin.html"><button class="history-button">Back to History Page</button></a>   
+
+
+    <h1 class="e">Cancellation Details</h1>
+    <div class="cancellation-table">
+
+        <table>
+            <tr>
+                <th>Name of Pitch</th>
+                <th>Reservation Date</th>
+                <th>Cancellation Date</th>
+                <th>Date</th>
+
+            </tr>
+            <tr>
+                <td>Wembly</td>
+                <td>20/5/2024</td>
+                <td>18/5/2024</td>
+                <td>7:00PM - 8:00PM</td>
+
+            </tr>
+        </table>
+    </div>
+    <div class="confirmation-message">
+        <p>
+        <h2>Are you sure you want to cancel?</h2>
+        </p>
+        <div class="buttons">
+            <button class="cancel-button"><a href="cancelation.html" style="text-decoration: none;color: white;">Yes</a></button>
+            <button class="home-button"><a href="1.home.html" style="text-decoration: none;color: white;">Back to Home Page</a></button>
+        </div>
+    </div>
+    
+
+
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h2>Contact Us</h2>
+                <p>Email: E7gez@gmail.com</p>
+                <p>Phone: +01000000000</p>
+            </div>
+
+            <div class="footer-section">
+                <h2>Address</h2>
+                <p>ABC Street, Asyut</p>
+                <p>Egypt</p>
+            </div>
+
+            <div class="footer-section">
+                <h2>Follow Us</h2>
+
+
+                <a href="https://www.facebook.com/" target="_blank">
+                    <img src="face.png" alt="Facebook Icon" width="30">
+                </a>
+                <br><br>
+
+                <a href="https://www.instagram.com/" target="_blank">
+                    <img src="inst.png" alt="Instagram Icon" width="30">
+
+                </a>
+
+
+            </div>
+
+        </div>
+    </footer>
+</body>
+
+</html>

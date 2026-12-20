@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E7GEZ</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            display: flex;
+            
+            flex-direction: column;
+            align-items: flex-start;
+            color: aliceblue;
+            text-align: left;
+            
+        }
+
+        .background-container {
+            background: url('back.jpeg') no-repeat center center fixed;
+            background-size: cover;
+            position: fixed;
+            width: 100%;
+            height: 100%;
+            filter: blur(5px);
+            z-index: -1;
+            
+        }
+
+        header {
+            background-color: #000000;
+            color: aliceblue;
+            text-align: left;
+            padding: 20px;
+            width: 100%;
+            
+        }
+
+        header h1 {
+            margin-top: 15px ;
+            margin-left: 70px;
+        }
+
+        nav {
+            background-color: #000000;
+            text-align: center;
+            padding: 10px;
+            width: 100%;
+            margin-top: -60px;
+        }
+
+        nav a {
+            color: aliceblue;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+            font-size: 22px;
+            transform: scale(1.1);
+            border: 1px;
+            
+        }
+
+        nav a:hover {
+            border: 2px solid aliceblue;
+            margin: 20px;
+            border-color: aliceblue;
+            transition: 0.3s;
+            transform-origin: 0.3s;
+            background-color: aliceblue;
+            color: black;
+            font-size: 25px;
+            border-radius: 15%;
+            border-width: 10px;
+
+        }
+
+        .profile-btn {
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            background-color: aliceblue;
+            color: aliceblue;
+            text-decoration: none;
+            padding: 5px;
+            border-radius: 50%;
+            font-weight: bold;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: background-color 0.3s;
+        }
+
+        .profile-btn:hover {
+            background-color: #696969;
+            transform: scale(1.1);
+        }
+
+        .container {
+            text-align: left;
+            padding: 50px;
+            max-width: 800px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 1;
+        }
+
+        .container h2 {
+          font-size: 37px;
+        }
+
+        .booking-btn {
+            display: inline-block;
+            padding: 20px 40px;
+            background-color: #000000;
+            color: aliceblue;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: background-color 0.3s;
+            margin-top: 20px;
+            
+        }
+
+        .booking-btn:hover {
+            background-color: #ffffff;
+            color: #000000;
+            font-size:20px ;
+        }
+
+        footer {
+            background-color: #000000;
+            color: aliceblue;
+            text-align: center;
+            padding: 6px 0;
+            width: 100%;
+            position: absolute;
+            bottom: 0;
+            z-index: 0;
+        }
+
+        .footer-content {
+            display: flex;
+            justify-content: space-between;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .footer-section {
+            flex: 1;
+            padding: 0 20px;
+        }
+
+        .footer-section h2 {
+            color: aliceblue;
+            margin-bottom: 10px;
+        }
+
+        .footer-section p {
+            font-size: 14px;
+            line-height: 1.6;
+        }
+
+       .footer a {
+        background-color: aliceblue;
+        color: aliceblue;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+            font-size: 22px;
+            border: 1px;
+            
+       }
+
+       .footer-section a:hover {
+   
+    width: 20;
+       }
+       .msg
+       {
+
+    margin-top: 110px;
+    padding-left: 585px;
+       }
+       .HOME {
+            display: inline-block;
+            padding: 20px 40px;
+            background-color: #000000;
+            color: aliceblue;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: 0.3s;
+            margin-top: 20px;
+            margin-left: 140px;
+        }
+
+        .HOME:hover {
+            background-color: #ffffff;
+            color: #000000;
+            font-size:20px ;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="background-container"></div>
+
+    <header>
+        <a href="" class="profile-btn"><img src="user.png" alt="Profile Icon" width="50"></a>
+        <h1>E7GEZ</h1>
+        <nav>
+          <a href="">Home</a>
+          <a href="">Discover</a>
+          <a href="">Community</a>
+          <a href="">About</a>
+      </nav>
+    </header>
+
+   
+
+    <div class="msg">
+        <h1>Cancelation has been done</h1>
+        <a href="1.home.html" class="HOME">HOME</a>
+
+    </div>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h2>Contact Us</h2>
+                <p>Email: E7gez@gmail.com</p>
+                <p>Phone: +01000000000</p>
+            </div>
+
+            <div class="footer-section">
+                <h2>Address</h2>
+                <p>ABC Street, Asyut</p>
+                <p>Egypt</p>
+            </div>
+
+            <div class="footer-section">
+              <h2>Follow Us</h2>
+              
+              
+              <a href="https://www.facebook.com/" target="_blank">
+                  <img src="face.png" alt="Facebook Icon" width="30" >
+              </a>
+          <br><br>
+              
+              <a href="https://www.instagram.com/" target="_blank">
+                  <img src="inst.png" alt="Instagram Icon" width="30">
+
+              </a>
+          
+              
+          </div>
+          
+        </div>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>E7GEZ</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            color: aliceblue;
+            text-align: center;
+        }
+
+        .background-container {
+            background: url('back.jpeg') no-repeat center center fixed;
+            background-size: cover;
+            position: fixed;
+            width: 100%;
+            height: 100%;
+            filter: blur(5px);
+            z-index: -1;
+        }
+
+        header {
+            background-color: #000000;
+            color: aliceblue;
+            text-align: right;
+            padding: 20px;
+            width: 100%;
+        }
+
+        header h1 {
+            margin-top: 12px ;
+            margin-right: 5%;
+        }
+
+        nav {
+            background-color: #000000;
+            text-align: center;
+            padding: 10px;
+            width: 100%;
+            margin-top: -60px;
+        }
+
+        nav a {
+            color: aliceblue;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+            font-size: 22px;
+            transform: scale(1.1);
+            border: 1px;
+        }
+
+        nav a:hover {
+            border: 2px solid aliceblue;
+            margin: 20px;
+            border-color: aliceblue;
+            transition: 0.3s;
+            transform-origin: 0.3s;
+            background-color: aliceblue;
+            color: black;
+            font-size: 25px;
+            border-radius: 15%;
+            border-width: 10px;
+        }
+
+        .profile-btn {
+            position: absolute;
+            top: auto;
+            left: auto;
+            background-color: aliceblue;
+            color: aliceblue;
+            text-decoration: none;
+            padding: 5px;
+            border-radius: 50%;
+            font-weight: bold;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: background-color 0.3s;
+        }
+
+        .profile-btn:hover {
+            background-color: #ffffff;
+            transform: scale(1.1);
+        }
+
+        
+        #container {
+            display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding: 50px;
+        max-width: 80%;
+        margin: 0 auto;
+        }
+
+    #name {
+        margin-bottom: 10px;
+        text-align: center; 
+    
+    }
+
+    #spec {
+        text-align: left;
+        width: 60%;
+        margin-bottom: 10px;
+        font-size: 20x;
+        font-weight: bold;
+    
+        }
+
+    #image {
+        width: 160px;
+        height: 160px; 
+        border: 1px solid #000000;
+        border-radius: 8px;
+        float: right;
+        }
+
+
+    #booking {
+        margin-top: auto; 
+        text-align: center; 
+        size: 100px;
+        }
+
+
+
+        #booking-btn {
+            display: inline-block;
+            padding: 10px 20px;
+            background-color: #000000;
+            color: aliceblue;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        #booking-btn:hover {
+            background-color: #ffffff;
+            color: #000000;
+            font-size: 20px;
+        }
+
+
+
+
+
+        footer {
+            background-color: #000000;
+            color: aliceblue;
+            text-align: center;
+            padding: 6px 0;
+            width: 100%;
+            position: absolute;
+            bottom: 0;
+            z-index: 0;
+        }
+
+        .footer-content {
+            display: flex;
+            justify-content: space-between;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .footer-section {
+            flex: 1;
+            padding: 0 20px;
+        }
+
+        .footer-section h2 {
+            color: aliceblue;
+            margin-bottom: 10px;
+        }
+
+        .footer-section p {
+            font-size: 14px;
+            line-height: 1.6;
+        }
+
+        .footer a {
+            background-color: aliceblue;
+            color: aliceblue;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+            font-size: 22px;
+            border: 1px;
+        }
+    </style>
+</head>
+<body>
+    <div class="background-container"></div>
+
+    <header>
+        <a href="" class="profile-btn"><img src="user.png" alt="Profile Icon" width="50"></a>
+        <h1>E7GEZ</h1>
+        <nav>
+            <a href="1.home.html">Home</a>
+          <a href="1.1.Discover.html">Discover</a>
+          <a href="1.2.Community.html">Community</a>
+          <a href="1.3.about.html">About</a>
+        </nav>
+    </header>
+
+    <div id="container">
+
+        <div id="name"><h1>Field Name: Barca</h1></div>
+
+
+        <div id="spec">
+            <img id="image" src="foat 2.jpg" alt="Soccer Field Image">
+            <p> </p>
+            <p> </p>
+            <p>Rating: 5 stars</p>
+            <p>Price: 70 L.E per hour</p>
+            <p>Distance: 2 KM</p>
+        </div>
+        
+        
+
+        <div id="booking">
+            <h3>Book a Slot</h3>
+            <form action="#" method="post">
+                <label for="day">Select Day:</label>
+                <select name="day" id="day" required>
+                    <option value="sunday">Sunday</option>
+                    <option value="monday">Monday</option>
+                    <option value="tuesday">Tuesday</option>
+                    <option value="wednesday">Wednesday</option>
+                    <option value="thursday">Thursday</option>
+                    <option value="friday">Friday</option>
+                    <option value="saturday">Saturday</option>
+                </select>
+
+                <label for="hour">Select Hour:</label>
+                <select name="hour" id="hour" required>
+                    <option value="1">1:00 - 2:00 </option>
+                    <option value="2">2:00 - 3:00 </option>
+                    <option value="3">3:00 - 4:00 </option>
+                    <option value="4">4:00 - 5:00 </option>
+                    <option value="5">5:00 - 6:00 </option>
+                    <option value="6">6:00 - 7:00 </option>
+                    <option value="7">7:00 - 8:00 </option>
+                    <option value="8">8:00 - 9:00 </option>
+                    <option value="9">9:00 - 10:00 </option>
+                    <option value="10">10:00 - 11:00 </option>
+                    <option value="11">11:00 - 12:00 </option>
+                    <option value="12">12:00 - 1:00 </option>
+                </select>
+                
+                <label for="time">Select Time:</label>
+                <select name="time" id="time" required>
+                    <option value="1">AM</option>
+                    <option value="2">PM</option>
+                </select>
+
+                <a href="" id="booking-btn">Submit</a>
+            </form>
+        </div>
+    </div>
+
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h2>Contact Us</h2>
+                <p>Email: E7gez@gmail.com</p>
+                <p>Phone: +01000000000</p>
+            </div>
+
+            <div class="footer-section">
+                <h2>Address</h2>
+                <p>ABC Street, Asyut</p>
+                <p>Egypt</p>
+            </div>
+
+            <div class="footer-section">
+                <h2>Follow Us</h2>
+                <a href="https://www.facebook.com/" target="_blank">
+                    <img src="face.png" alt="Facebook Icon" width="30" >
+                </a>
+                <br><br>
+                <a href="https://www.instagram.com/" target="_blank">
+                    <img src="inst.png" alt="Instagram Icon" width="30">
+                </a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

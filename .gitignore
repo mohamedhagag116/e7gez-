@@ -1,0 +1,14 @@
+# Editor & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary Office lock files
+~$*.docx
+~$*.pptx
+~$*.xlsx
+
+# Local backup archive
+sc.zip

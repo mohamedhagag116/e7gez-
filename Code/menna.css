@@ -1,0 +1,101 @@
+*{
+ box-sizing: border-box;
+ margin: 0;
+ padding: 0;
+ 
+}
+/* .kolo{
+    background-color: blue;
+} */
+.divl{
+    background-color: rgba(0, 0, 0, 0.658);
+    float: left;
+    width: 20%;
+    height: 100vh;
+    box-sizing: border-box;
+}
+.divr{
+    float: right;
+    background-color: rgba(0, 0, 0, 0.404);
+    width: 80%;
+    height: 100vh;
+    box-sizing: border-box;
+   
+}
+a{
+    display: block;
+    border: 1px solid rgb(248, 247, 247);
+    text-align: center;
+    text-decoration: none;
+    width: 50%;
+    height: 9vh;
+    box-sizing: border-box;
+    /* background-color: blueviolet; */
+    border-radius: 30px;
+    margin: 35% 17% ;
+    padding-top: 25px;
+    color: rgb(255, 254, 254);
+    font-weight: 700;
+    background: transparent;
+    cursor: pointer;
+    
+}
+a:hover{
+ background-color: azure;
+ color: black;
+}
+img{
+    width: 60px;
+    height: 80px;
+}
+input{
+    display: block;
+    background: rgba(255, 255, 255, 0.473);
+    border-radius: 20px;
+    color: rgb(255, 254, 254);
+    font-weight: 700;
+    font-size: 20px;
+
+}
+label{
+    display: block;
+    font-size: 20px;
+    color: white;
+}
+.kolo{
+    background: url(back.jpeg) no-repeat 
+    center center fixed; 
+  background-size: cover;
+ position: fixed;
+ width: 100%;
+ height: 100%;
+  background-size: cover;
+ 
+ 
+  
+}
+center{ 
+    padding-top: 10%;
+    background-color: rgba(0, 0, 0, 0.712);
+    width: 50%;
+    height: 80vh;
+    margin-left: 25%;
+    margin-top: 5%;
+    border-radius: 30px;
+   
+}
+button
+{
+    background-color: transparent;
+    border: 2px solid rgb(255, 250, 250);
+    border-radius: 20px;
+    width: 20%;
+    height: 30px;
+    margin-top: 2%;
+    font-weight: 800;
+    color: white;
+}
+button:hover{
+    background-color: white;
+    color: black;
+}
